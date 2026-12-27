@@ -1,0 +1,18 @@
+@import 'tailwindcss';
+@source '../../node_modules/streamdown/dist/*.js';
+:root { color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #0b0d10; color: #e5e7eb; font-family: Arial, Helvetica, sans-serif; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
+::selection { background: #365b8c; }
+.workspace { --bg: #101113; --panel: #181a1d; --line: #303238; --hover: #262a30; --fg: #edf0f3; --muted: #a0a7b2; --accent: #a9e3d4; --accent-text: #122820; --danger: #ffacad; color-scheme: dark; }
+.workspace[data-theme='light'] { --bg: #f9fafb; --panel: #fff; --line: #d4dae0; --hover: #e7edf2; --fg: #171b20; --muted: #565f68; --accent: #185f51; --accent-text: #fff; --danger: #a32230; color-scheme: light; }
+@media (prefers-color-scheme: light) {
+  .workspace[data-theme='system'] { --bg: #f9fafb; --panel: #fff; --line: #d4dae0; --hover: #e7edf2; --fg: #171b20; --muted: #565f68; --accent: #185f51; --accent-text: #fff; --danger: #a32230; color-scheme: light; }
+}
+.workspace button { outline-color: var(--accent); }
+.workspace dialog label { font-size: .875rem; }
+.field { width: 100%; min-width: 0; border: 1px solid var(--line); border-radius: .5rem; background: var(--bg); padding: .5rem .65rem; color: var(--fg); }
+.field:focus-visible { outline: 1px solid var(--accent); }
+.field.pl-9 { padding-left: 2.25rem; }
